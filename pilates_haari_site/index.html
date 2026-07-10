@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>פילאטיס האר״י · אתר מלא</title>
+<meta content="פילאטיס האר״י — סטודיו פילאטיס קלאסי בירושלים, אודות ויצירת קשר." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700;800;900&amp;family=Heebo:wght@300;400;500;700;800;900&amp;family=Miriam+Libre:wght@400;700&amp;family=Noto+Sans+Hebrew:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+
+<noscript><link href="css/noscript.css" rel="stylesheet"/></noscript>
+
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<div class="site-header__inner">
+<a class="brand" data-route="home" href="#home"><span>פילאטיס האר״י</span></a>
+<button aria-controls="nav-overlay" aria-haspopup="true" class="menu-btn" data-menu-open="">
+<span>תפריט</span><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M5 6.5A1.5 1.5 0 0 1 6.5 5h11a1.5 1.5 0 0 1 0 3h-11A1.5 1.5 0 0 1 5 6.5Zm0 5.5a1.5 1.5 0 0 1 1.5-1.5h11a1.5 1.5 0 0 1 0 3h-11A1.5 1.5 0 0 1 5 12Zm0 5.5A1.5 1.5 0 0 1 6.5 16h11a1.5 1.5 0 0 1 0 3h-11A1.5 1.5 0 0 1 5 17.5Z"></path></svg>
+</button>
+</div>
+</header>
+<div aria-hidden="true" aria-label="ניווט באתר" class="nav-overlay" id="nav-overlay" role="dialog">
+<div class="nav-overlay__bar">
+<span class="brand"><span>פילאטיס האר״י</span></span>
+<button class="nav-close" data-menu-close=""><span>סגירה</span><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M7.05 5.64a1 1 0 0 0-1.41 1.41L10.59 12l-4.95 4.95a1 1 0 1 0 1.41 1.41L12 13.41l4.95 4.95a1 1 0 0 0 1.41-1.41L13.41 12l4.95-4.95a1 1 0 0 0-1.41-1.41L12 10.59 7.05 5.64Z"></path></svg></button>
+</div>
+<nav><ul class="nav-list"><li><a aria-current="page" class="nav-link" data-route="home" href="#home"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 3.1 3 10.4v9.1A1.5 1.5 0 0 0 4.5 21h4.4v-5.6a1.5 1.5 0 0 1 1.5-1.5h3.2a1.5 1.5 0 0 1 1.5 1.5V21h4.4a1.5 1.5 0 0 0 1.5-1.5v-9.1L12 3.1Z"></path><path d="M12 1.8 1.8 10.1l1.4 1.7L12 4.7l8.8 7.1 1.4-1.7L12 1.8Z"></path></svg><span>דף הבית</span></a></li>
+<li><a class="nav-link" data-route="about" href="#about-page"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm0 4.1a1.45 1.45 0 1 1 0 2.9 1.45 1.45 0 0 1 0-2.9Zm2 11h-4v-1.8h1V12h-1v-1.8h3v5.6h1v1.8Z"></path></svg><span>אודות הסטודיו</span></a></li>
+<li><a class="nav-link" data-route="schedule" href="#schedule-page"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1.2A2.8 2.8 0 0 1 22 6.8v12.4A2.8 2.8 0 0 1 19.2 22H4.8A2.8 2.8 0 0 1 2 19.2V6.8A2.8 2.8 0 0 1 4.8 4H6V3a1 1 0 0 1 1-1Zm13 7H4v10.2c0 .44.36.8.8.8h14.4c.44 0 .8-.36.8-.8V9Zm-13 3h3v3H7v-3Zm4.5 0h3v3h-3v-3Zm4.5 0h3v3h-3v-3ZM7 16h3v2.5H7V16Zm4.5 0h3v2.5h-3V16Z"></path></svg><span>לוח שיעורים</span></a></li>
+<li><a class="nav-link" data-route="pricing" href="#pricing-page"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M5 3.5h14a1.5 1.5 0 0 1 1.5 1.5v16l-3-1.8-3 1.8-3-1.8-3 1.8-3-1.8-3 1.8V5A1.5 1.5 0 0 1 5 3.5Zm2 4v2h10v-2H7Zm0 4v2h6v-2H7Zm8.4 0a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Z"></path></svg><span>מחירים</span></a></li>
+<li><a class="nav-link" data-route="home" href="#contact"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M6.7 3.2 9 8.5 7.2 10c1.1 2.3 2.9 4.1 5.2 5.2L14 13.4l5.3 2.3a1.5 1.5 0 0 1 .8 1.8l-.8 2.5a1.5 1.5 0 0 1-1.5 1A15.8 15.8 0 0 1 3 6.2a1.5 1.5 0 0 1 1-1.5l2.5-.8a1.5 1.5 0 0 1 1.8.8Z"></path></svg><span>צרו קשר</span></a></li>
+</ul></nav>
+<div class="nav-overlay__foot"></div>
+</div>
+<div data-page="" id="page-home"><main>
+<section class="hero" id="home">
+<div class="hero__media"><video autoplay="" class="hero__video" loop="" muted="" playsinline="" poster="assets/images/embedded-01.jpg" preload="metadata"><source src="assets/videos/VN20260709_152327.mp4" type="video/mp4"/><img alt="שיעור פילאטיס בסטודיו" src="assets/images/embedded-02.jpg"/></video></div>
+<div class="hero__scrim"></div>
+<div class="hero__inner container">
+<h1>פילאטיס האר״י</h1>
+<div class="hero__cta">
+<a class="btn btn--ghost" data-route="home" href="#contact"><span>קבעו שיעור ראשון</span></a>
+</div>
+</div>
+</section><section class="quote section">
+<div class="quote__media"><img alt="סטודיו פילאטיס עם מכשירי רפורמר" decoding="async" loading="lazy" src="https://images.pexels.com/photos/36833354/pexels-photo-36833354.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800"/></div>
+<div class="quote__scrim"></div>
+<div class="container reveal">
+<svg aria-hidden="true" class="quote__mark" fill="currentColor" viewbox="0 0 24 24"><path d="M6 5C3.8 6.5 2.5 9 2.5 12.2c0 3.1 1.7 4.8 3.9 4.8 1.9 0 3.3-1.4 3.3-3.3 0-1.8-1.3-3.1-3-3.1-.3 0-.7 0-.9.1.3-1.6 1.6-3.2 3.4-4.2zm10 0c-2.2 1.5-3.5 4-3.5 7.2 0 3.1 1.7 4.8 3.9 4.8 1.9 0 3.3-1.4 3.3-3.3 0-1.8-1.3-3.1-3-3.1-.3 0-.7 0-.9.1.3-1.6 1.6-3.2 3.4-4.2z"></path></svg>
+<blockquote>
+<p class="quote__text">Pilates is gaining the mastery of your mind over the complete control of your body.</p>
+<p class="quote__by">Romana Kryzanowska</p>
+</blockquote>
+</div>
+</section><section class="page-hero page-hero--video" id="about">
+<div class="page-hero__media">
+<video autoplay="" loop="" muted="" playsinline="" preload="metadata" poster="assets/images/embedded-03.jpg">
+<source src="assets/videos/Screen_Recording_20260709_150721_Instagram.mp4" type="video/mp4"/>
+<img alt="אימון פילאטיס רפורמר בסטודיו מואר" src="assets/images/embedded-04.jpg"/>
+</video>
+</div>
+<div class="container">
+<h1>הסטודיו</h1>
+<p>פילאטיס האר״י הינו סטודיו לפילאטיס קלאסי מבית <span class="en" dir="ltr">'Romana's Pilates International'</span>.</p><p>בית הספר הגבוה ללימודי פילאטיס קלאסי, המאובזר במכשירי <span class="en" dir="ltr">GRATZ Pilates</span> המקוריים.</p></div>
+</section><section class="section method-section method-section--home">
+<div class="container">
+<div class="about-split">
+<div class="about-split__media about-split__media--square reveal"><img alt="אימון פילאטיס קלאסי על מכשירי פילאטיס" decoding="async" loading="lazy" src="assets/images/embedded-05.jpg"/></div>
+<div class="reveal classic-method__body">
+<h2>השיטה הקלאסית</h2>
+<p>אנו נאמנים לשיטה שפיתח ג'וזף פילאטיס והעבירה הלאה רומנה קריז'נובסקה — רצף מדויק של תרגילים הבונה כוח, גמישות ושליטה מהמרכז החוצה.</p>
+<p>העבודה נעשית על מכשירי <span class="en" dir="ltr">GRATZ</span>, היצרנית המקורית של מכשירי הפילאטיס, כדי לשמר את הדיוק והאיכות של השיטה המקורית.</p>
+<a class="btn btn--ghost classic-method__more" data-route="about" href="#about-page"><span>קראו עוד</span></a>
+</div>
+</div>
+</div>
+</section>
+<section class="team section">
+<div class="container">
+<h2 class="reveal">הכירו</h2>
+<div class="team__carousel"><div aria-label="צוות הסטודיו" class="team__track"><article class="member">
+<div class="member__photo"><img alt="מדריכת פילאטיס בסטודיו" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">נעמה כהן</h3>
+<p class="member__role">מייסדת ומדריכה ראשית</p>
+<p class="member__bio">מוסמכת Romana's Pilates International, מלמדת פילאטיס קלאסי מעל 15 שנה.</p>
+</div>
+</article><article class="member">
+<div class="member__photo"><img alt="מדריך פילאטיס בסטודיו" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">יהונתן ברק</h3>
+<p class="member__role">מדריך בכיר</p>
+<p class="member__bio">מתמחה בשיקום ותנועה מדויקת על מכשירי GRATZ המקוריים.</p>
+</div>
+</article><article class="member">
+<div class="member__photo"><img alt="מדריכת פילאטיס קלאסי" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">שירה לוין</h3>
+<p class="member__role">מדריכה</p>
+<p class="member__bio">משלבת דיוק קלאסי עם אווירה ביתית, חמה ומזמינה.</p>
+</div>
+</article><article class="member">
+<div class="member__photo"><img alt="מדריכת פילאטיס מכשירים" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">דוד אזולאי</h3>
+<p class="member__role">מדריך</p>
+<p class="member__bio">ליווי אישי לכל מתאמן, מהמתחיל ועד המתקדם ביותר.</p>
+</div>
+</article><article aria-hidden="true" class="member">
+<div class="member__photo"><img alt="מדריכת פילאטיס בסטודיו" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">נעמה כהן</h3>
+<p class="member__role">מייסדת ומדריכה ראשית</p>
+<p class="member__bio">מוסמכת Romana's Pilates International, מלמדת פילאטיס קלאסי מעל 15 שנה.</p>
+</div>
+</article><article aria-hidden="true" class="member">
+<div class="member__photo"><img alt="מדריך פילאטיס בסטודיו" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">יהונתן ברק</h3>
+<p class="member__role">מדריך בכיר</p>
+<p class="member__bio">מתמחה בשיקום ותנועה מדויקת על מכשירי GRATZ המקוריים.</p>
+</div>
+</article><article aria-hidden="true" class="member">
+<div class="member__photo"><img alt="מדריכת פילאטיס קלאסי" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">שירה לוין</h3>
+<p class="member__role">מדריכה</p>
+<p class="member__bio">משלבת דיוק קלאסי עם אווירה ביתית, חמה ומזמינה.</p>
+</div>
+</article><article aria-hidden="true" class="member">
+<div class="member__photo"><img alt="מדריכת פילאטיס מכשירים" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">דוד אזולאי</h3>
+<p class="member__role">מדריך</p>
+<p class="member__bio">ליווי אישי לכל מתאמן, מהמתחיל ועד המתקדם ביותר.</p>
+</div>
+</article><article aria-hidden="true" class="member">
+<div class="member__photo"><img alt="מדריכת פילאטיס בסטודיו" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">נעמה כהן</h3>
+<p class="member__role">מייסדת ומדריכה ראשית</p>
+<p class="member__bio">מוסמכת Romana's Pilates International, מלמדת פילאטיס קלאסי מעל 15 שנה.</p>
+</div>
+</article><article aria-hidden="true" class="member">
+<div class="member__photo"><img alt="מדריך פילאטיס בסטודיו" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">יהונתן ברק</h3>
+<p class="member__role">מדריך בכיר</p>
+<p class="member__bio">מתמחה בשיקום ותנועה מדויקת על מכשירי GRATZ המקוריים.</p>
+</div>
+</article><article aria-hidden="true" class="member">
+<div class="member__photo"><img alt="מדריכת פילאטיס קלאסי" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">שירה לוין</h3>
+<p class="member__role">מדריכה</p>
+<p class="member__bio">משלבת דיוק קלאסי עם אווירה ביתית, חמה ומזמינה.</p>
+</div>
+</article><article aria-hidden="true" class="member">
+<div class="member__photo"><img alt="מדריכת פילאטיס מכשירים" decoding="async" fetchpriority="high" loading="eager" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/></div>
+<div class="member__body">
+<h3 class="member__name">דוד אזולאי</h3>
+<p class="member__role">מדריך</p>
+<p class="member__bio">ליווי אישי לכל מתאמן, מהמתחיל ועד המתקדם ביותר.</p>
+</div>
+</article></div></div>
+</div>
+</section>
+</main><section class="page-hero" id="contact">
+<div class="container">
+<h1>קבעו שיעור ראשון</h1>
+<p>השאירו פרטים ונחזור אליכם לתיאום שיעור ראשון,<br/>או פנו אלינו ישירות.</p>
+</div>
+</section><section class="section contact-details"><div class="container"><div class="contact-grid"><div class="reveal">
+<form id="contact-form" novalidate="">
+<div class="form-row">
+<div class="field"><label for="name">שם מלא</label><input id="name" name="name" required="" type="text"/></div>
+<div class="field"><label for="phone">טלפון</label><input dir="ltr" id="phone" name="phone" required="" type="tel"/></div>
+</div>
+<div class="field"><label for="msg">משהו להוסיף או לשאול</label><textarea id="msg" name="msg" placeholder="מטרה מיוחדת, בירור או כל שאלה נוספת" required=""></textarea></div>
+<div class="contact-submit"><button class="btn btn--primary" type="submit"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M3.2 4.2a1 1 0 0 1 1.1-.1l16 7a1 1 0 0 1 0 1.8l-16 7a1 1 0 0 1-1.4-1.1l1.4-5.4L12 12 4.3 10.6 2.9 5.2a1 1 0 0 1 .3-1Z"></path></svg><span>שליחת פנייה</span></button><div class="form-ok" id="form-ok">תודה! פנייתכם נשלחה.</div></div>
+</form>
+</div><div class="contact-info reveal">
+<div class="map"><iframe allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%D7%A8%D7%97%27%20%D7%94%D7%90%D7%A8%22%D7%99%2012%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&amp;output=embed" title="מפת הגעה לפילאטיס האר״י"></iframe></div>
+<div class="info-item"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.5A7.5 7.5 0 0 0 4.5 10c0 5.2 7.5 11.5 7.5 11.5S19.5 15.2 19.5 10A7.5 7.5 0 0 0 12 2.5Zm0 10.1a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2Z"></path></svg><div><p>רח' האר"י 12, ירושלים</p></div></div>
+<div class="info-item"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M6.7 3.2 9 8.5 7.2 10c1.1 2.3 2.9 4.1 5.2 5.2L14 13.4l5.3 2.3a1.5 1.5 0 0 1 .8 1.8l-.8 2.5a1.5 1.5 0 0 1-1.5 1A15.8 15.8 0 0 1 3 6.2a1.5 1.5 0 0 1 1-1.5l2.5-.8a1.5 1.5 0 0 1 1.8.8Z"></path></svg><div><p dir="ltr">053-202-0204</p></div></div>
+<div class="info-item"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm1 10 4.3 2.5-1.1 1.9-5.2-3V7h2v5.5Z"></path></svg><div><p>א׳–ה׳ 07:00–20:00 · ו׳ 08:00–13:00</p></div></div>
+</div></div></div></section></div>
+<div data-page="" hidden="" id="about-page">
+<!-- About page content from the original about.html -->
+<main>
+<section class="page-hero page-hero--video" id="about-page-hero">
+<div class="page-hero__media">
+<video autoplay="" loop="" muted="" playsinline="" preload="metadata" poster="assets/images/embedded-06.jpg">
+<source src="assets/videos/Screen_Recording_20260709_150721_Instagram.mp4" type="video/mp4"/>
+<img alt="אימון פילאטיס רפורמר בסטודיו מואר" src="assets/images/embedded-07.jpg"/>
+</video>
+</div>
+<div class="container">
+<h1>אודות הסטודיו</h1>
+<p>פילאטיס האר״י הינו סטודיו לפילאטיס קלאסי מבית <span class="en" dir="ltr">'Romana's Pilates International'</span>.</p><p>בית הספר הגבוה ללימודי פילאטיס קלאסי, המאובזר במכשירי <span class="en" dir="ltr">GRATZ Pilates</span> המקוריים.</p></div>
+</section><section class="section method-section method-section--about">
+<div class="container">
+<div class="about-split">
+<div class="about-split__media about-split__media--square reveal"><img alt="אימון פילאטיס קלאסי על מכשירי פילאטיס" decoding="async" loading="lazy" src="assets/images/embedded-08.jpg"/></div>
+<div class="reveal">
+<h2>השיטה הקלאסית</h2>
+<p>אנו נאמנים לשיטה שפיתח ג'וזף פילאטיס והעבירה הלאה רומנה קריז'נובסקה — רצף מדויק של תרגילים הבונה כוח, גמישות ושליטה מהמרכז החוצה.</p>
+<p>העבודה נעשית על מכשירי <span class="en" dir="ltr">GRATZ</span>, היצרנית המקורית של מכשירי הפילאטיס, כדי לשמר את הדיוק והאיכות של השיטה המקורית.</p>
+</div>
+</div>
+</div>
+</section><section class="quote section">
+<div class="quote__media"><img alt="שיעור פילאטיס מכשירים בסטודיו" decoding="async" loading="lazy" src="assets/images/embedded-09.jpg"/></div>
+<div class="quote__scrim"></div>
+<div class="container reveal">
+<svg aria-hidden="true" class="quote__mark" fill="currentColor" viewbox="0 0 24 24"><path d="M6 5C3.8 6.5 2.5 9 2.5 12.2c0 3.1 1.7 4.8 3.9 4.8 1.9 0 3.3-1.4 3.3-3.3 0-1.8-1.3-3.1-3-3.1-.3 0-.7 0-.9.1.3-1.6 1.6-3.2 3.4-4.2zm10 0c-2.2 1.5-3.5 4-3.5 7.2 0 3.1 1.7 4.8 3.9 4.8 1.9 0 3.3-1.4 3.3-3.3 0-1.8-1.3-3.1-3-3.1-.3 0-.7 0-.9.1.3-1.6 1.6-3.2 3.4-4.2z"></path></svg>
+<blockquote>
+<p class="quote__text">Physical fitness is the first requisite of happiness.</p>
+<p class="quote__by">Joseph Pilates</p>
+</blockquote>
+</div>
+</section><section class="intro section">
+<div class="container">
+<div class="intro__grid reveal">
+<div>
+<p>פילאטיס האר״י הוקם בשנת 2017 ע״י נעמה מנור תורג׳מן. הסטודיו ממוקם בפאתי ירושלים בשכונת רחביה הציורית.</p>
+<p>פילאטיס האר״י מאובזר במגוון רחב של מכשירי פילאטיס קלאסי מחברת <span class="en" dir="ltr">GRATZ Pilates</span> היצרנית המקורית של מכשירי הפילאטיס. החברה הוקמה בניו-יורק ב-1928 ע״י פרנק גראץ וכל המכשירים מיוצרים בהתאמה אישית המאפשרת אימון מדויק ובריא.</p>
+<p>ניתן לקרוא עוד על חברת <span class="en" dir="ltr">GRATZ</span>.</p>
+<p>בסטודיו אנחנו מעבירים שיעורי קבוצה עד שישה מתאמנים, שיעורים פרטיים ודואטים.</p>
+<p>שיעורי הקבוצה מחולקים לפי רמות מתוך תפיסה שמתאמן צריך לדעת את הרפרטואר ולחזק את הגוף בהדרגתיות בצורה הבטוחה ביותר.</p>
+</div>
+<div class="about-split__media about-split__media--square"><img alt="אולם הסטודיו של פילאטיס האר״י עם מכשירי פילאטיס קלאסי" decoding="async" loading="lazy" src="assets/images/embedded-10.jpg"/></div>
+<div>
+<p>מהעובדה שכל תרגיל בפילאטיס בונה תרגיל וכך בעצם הגוף מתחזק בהדרגתיות ובצורה הבטוחה ביותר.</p>
+<p>בסטודיו השיעורים הם בקבוצות הומוגניות. כל מתאמן זוכה להתקדמות האישית שלו אל מול מורה שרואה את הגוף שלו ויכול לכוון אותו ולקדם אותו.</p>
+<p>השיעורים מחולקים לרמות:</p>
+<div aria-label="רמות השיעורים" class="level-grid">
+<div class="level-card" data-label="מתחילים"><strong>A</strong></div>
+<div class="level-card" data-label="עם נסיון התחלתי"><strong>AB</strong></div>
+<div class="level-card" data-label="רמה בינונית"><strong>B</strong></div>
+<div class="level-card" data-label="מתקדמים"><strong>C</strong></div>
+</div>
+<p>אנחנו מאמינים שמעבר לגוף חזק הוא גמיש. התנועה היא דבר מרפא.</p>
+<p>נשמח שתצטרפו אלינו,<br/>פילאטיס האר״י.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="about-booking schedule-booking section">
+<div class="container">
+<div class="contact-grid">
+<div class="schedule-booking__form reveal">
+<h2>קבעו שיעור ראשון</h2>
+<div class="schedule-booking__intro">
+<p>השאירו פרטים ונחזור אליכם לתיאום שיעור ראשון, או פנו אלינו ישירות.</p>
+</div>
+<form data-contact-form="" id="about-contact-form" novalidate="">
+<div class="form-row">
+<div class="field"><label for="about-name">שם מלא</label><input id="about-name" name="name" required="" type="text"/></div>
+<div class="field"><label for="about-phone">טלפון</label><input dir="ltr" id="about-phone" name="phone" required="" type="tel"/></div>
+</div>
+<div class="field"><label for="about-msg">משהו להוסיף או לשאול</label><textarea id="about-msg" name="msg" placeholder="מטרה מיוחדת, בירור או כל שאלה נוספת" required=""></textarea></div>
+<div class="contact-submit"><button class="btn btn--primary" type="submit"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M3.2 4.2a1 1 0 0 1 1.1-.1l16 7a1 1 0 0 1 0 1.8l-16 7a1 1 0 0 1-1.4-1.1l1.4-5.4L12 12 4.3 10.6 2.9 5.2a1 1 0 0 1 .3-1Z"></path></svg><span>שליחת פנייה</span></button><div class="form-ok">תודה! פנייתכם נשלחה.</div></div>
+</form>
+</div>
+<div class="contact-info reveal">
+<div class="map"><iframe allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%D7%A8%D7%97%27%20%D7%94%D7%90%D7%A8%22%D7%99%2012%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&amp;output=embed" title="מפת הגעה לפילאטיס האר״י"></iframe></div>
+<div class="info-item"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.5A7.5 7.5 0 0 0 4.5 10c0 5.2 7.5 11.5 7.5 11.5S19.5 15.2 19.5 10A7.5 7.5 0 0 0 12 2.5Zm0 10.1a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2Z"></path></svg><div><p>רח' האר"י 12, ירושלים</p></div></div>
+<div class="info-item"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M6.7 3.2 9 8.5 7.2 10c1.1 2.3 2.9 4.1 5.2 5.2L14 13.4l5.3 2.3a1.5 1.5 0 0 1 .8 1.8l-.8 2.5a1.5 1.5 0 0 1-1.5 1A15.8 15.8 0 0 1 3 6.2a1.5 1.5 0 0 1 1-1.5l2.5-.8a1.5 1.5 0 0 1 1.8.8Z"></path></svg><div><p dir="ltr">053-202-0204</p></div></div>
+<div class="info-item"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm1 10 4.3 2.5-1.1 1.9-5.2-3V7h2v5.5Z"></path></svg><div><p>א׳–ה׳ 07:00–20:00 · ו׳ 08:00–13:00</p></div></div>
+</div>
+</div>
+</div>
+</section>
+</main></div>
+<div data-page="" hidden="" id="pricing-page">
+<main>
+<section class="page-hero pricing-hero" id="pricing-page-hero">
+<div class="container">
+<h1>מחירים</h1>
+<p>מנויים, שיעורים פרטיים ודואטים בסטודיו פילאטיס האר״י.</p>
+</div>
+</section>
+<section class="pricing-page section">
+<div class="container">
+<div class="pricing-group reveal">
+<div class="pricing-group__head">
+<span class="pricing-index">01</span>
+<div>
+<h2>שיעורי קבוצות</h2>
+<p class="pricing-group__lead">שיעורים בקבוצות קטנות של עד 6 מתאמנים.</p>
+</div>
+</div>
+<div class="pricing-card-grid">
+<article class="price-card price-card--feature price-card--wide">
+<div class="price-card__tag">למצטרפים</div>
+<div class="price-card__line">
+<h3>כרטיסיית היכרות</h3>
+<p class="amount">300 <small>₪</small></p>
+</div>
+<p class="price-card__meta"><strong>4 שיעורים</strong> · 75 ₪ לשיעור</p>
+<p class="price-card__note">רכישה חד פעמית, בתוקף לחודש.</p>
+</article>
+<article class="price-card">
+<div class="price-card__tag">חד פעמי</div>
+<div class="price-card__line">
+<h3>שיעור ניסיון</h3>
+<p class="amount">75 <small>₪</small></p>
+</div>
+<p class="price-card__meta">רכישה חד פעמית</p>
+</article>
+<article class="price-card">
+<div class="price-card__tag">כרטיסייה</div>
+<div class="price-card__line">
+<h3>10 שיעורים</h3>
+<p class="amount">800 <small>₪</small></p>
+</div>
+<p class="price-card__meta">80 ₪ לשיעור · תקף ל-3 חודשים.</p>
+</article>
+<article class="price-card">
+<div class="price-card__tag">כרטיסייה</div>
+<div class="price-card__line">
+<h3>20 שיעורים</h3>
+<p class="amount">1,500 <small>₪</small></p>
+</div>
+<p class="price-card__meta">75 ₪ לשיעור · תקף ל-6 חודשים.</p>
+</article>
+<article class="price-card">
+<div class="price-card__tag">כרטיסייה</div>
+<div class="price-card__line">
+<h3>30 שיעורים</h3>
+<p class="amount">2,100 <small>₪</small></p>
+</div>
+<p class="price-card__meta">70 ₪ לשיעור · תקף לשנה.</p>
+</article>
+<article class="price-card">
+<div class="price-card__tag">בודד</div>
+<div class="price-card__line">
+<h3>שיעור בודד</h3>
+<p class="amount">90 <small>₪</small></p>
+</div>
+<p class="price-card__meta">ללא התחייבות לכרטיסייה.</p>
+</article>
+</div>
+</div>
+<div class="pricing-group reveal">
+<div class="pricing-group__head">
+<span class="pricing-index">02</span>
+<div>
+<h2>שיעורים פרטיים</h2>
+<p class="pricing-group__lead">שיעור פרטי שיתאים למתאמן באופן אישי</p>
+</div>
+</div>
+<div class="pricing-mini-grid">
+<article class="pricing-mini-card">
+<h3>שיעור פרטי</h3>
+<div class="pricing-row"><strong>שיעור בודד</strong><span>320 ₪</span></div>
+<div class="pricing-row"><strong>5 פרטי</strong><span>1,600 ₪ · 320 ₪ לשיעור</span></div>
+<div class="pricing-row"><strong>10 פרטי</strong><span>3,000 ₪ · 300 ₪ לשיעור</span></div>
+</article>
+<article class="pricing-mini-card">
+<h3>שיעורי דואט</h3>
+<p class="pricing-note">שיעורי דואט מתקיימים בתיאום מול הסטודיו.</p>
+<div class="pricing-row"><strong>שיעור בודד</strong><span>420 ₪</span></div>
+<div class="pricing-row"><strong>5 דואטים</strong><span>2,000 ₪ · 400 ₪ לשיעור</span></div>
+</article>
+</div>
+</div>
+<div class="pricing-cta reveal">
+<a class="btn btn--primary" data-route="home" href="#contact"><span>קבעו שיעור ראשון</span></a>
+</div>
+</div>
+</section>
+</main>
+</div>
+<div data-page="" hidden="" id="schedule-page">
+<main>
+<section class="schedule-page section">
+<div class="container">
+<div class="schedule-title reveal">
+<h1>לוח שיעורים</h1>
+</div>
+<div class="schedule-intro reveal">
+<p>זמני השיעורים והמדריכים עשויים להשתנות,<br/>אנא בדוק את האפליקציה שלנו ללוח הזמנים העדכני ביותר.</p>
+<p>לוח השעות מציג שיעורים קבוצתיים בלבד,<br/>שיעור פרטי ייקבע ישירות מול הלקוח.</p>
+</div>
+<div class="schedule-carousel reveal" data-schedule-carousel="">
+<div class="schedule-carousel__top">
+<div aria-live="polite" class="schedule-counter"><strong data-schedule-current="">01</strong><span>/</span><span data-schedule-total="">07</span></div>
+<div class="schedule-controls">
+<button aria-label="היום הקודם" class="schedule-nav" data-schedule-prev="" type="button"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M8.3 18.7a1 1 0 0 1 0-1.4l5.3-5.3-5.3-5.3a1 1 0 0 1 1.4-1.4l6 6a1 1 0 0 1 0 1.4l-6 6a1 1 0 0 1-1.4 0Z"></path></svg></button>
+<button aria-label="היום הבא" class="schedule-nav" data-schedule-next="" type="button"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M15.7 5.3a1 1 0 0 1 0 1.4L10.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0Z"></path></svg></button>
+</div>
+</div>
+<div class="schedule-board">
+<article class="schedule-day reveal">
+<div class="schedule-day__head"><h2>יום ראשון</h2></div>
+<div class="schedule-slot"><div class="schedule-slot__time">9:15</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">אנה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">18:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">נעמה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">19:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור C</span><span class="schedule-slot__teacher">נעמה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">20:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">ליאור</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">21:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A</span><span class="schedule-slot__teacher">ליאור</span></div></div>
+</article>
+<article class="schedule-day reveal">
+<div class="schedule-day__head"><h2>יום שני</h2></div>
+<div class="schedule-slot"><div class="schedule-slot__time">8:15</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">אנה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">9:15</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור B</span><span class="schedule-slot__teacher">אנה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">18:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A</span><span class="schedule-slot__teacher">ליאור</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">19:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור B</span><span class="schedule-slot__teacher">ליאור</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">20:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">ליאור</span></div></div>
+</article>
+<article class="schedule-day reveal">
+<div class="schedule-day__head"><h2>יום שלישי</h2></div>
+<div class="schedule-slot"><div class="schedule-slot__time">8:15</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A</span><span class="schedule-slot__teacher">לאה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">9:15</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">לאה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">18:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור C</span><span class="schedule-slot__teacher">אנה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">19:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">אורי</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">20:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A</span><span class="schedule-slot__teacher">אורי</span></div></div>
+</article>
+<article class="schedule-day reveal">
+<div class="schedule-day__head"><h2>יום רביעי</h2></div>
+<div class="schedule-slot"><div class="schedule-slot__time">9:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">נעמה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">18:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A</span><span class="schedule-slot__teacher">לאה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">19:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">לאה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">20:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">לאה</span></div></div>
+</article>
+<article class="schedule-day reveal">
+<div class="schedule-day__head"><h2>יום חמישי</h2></div>
+<div class="schedule-slot"><div class="schedule-slot__time">8:15</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">אנה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">9:15</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור B</span><span class="schedule-slot__teacher">אנה</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">18:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור B</span><span class="schedule-slot__teacher">ליאור</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">19:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">ליאור</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">20:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A</span><span class="schedule-slot__teacher">ליאור</span></div></div>
+</article>
+<article class="schedule-day reveal">
+<div class="schedule-day__head"><h2>יום שישי</h2></div>
+<div class="schedule-slot"><div class="schedule-slot__time">8:30</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">מדריכה מתחלפת</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">9:30</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור B</span><span class="schedule-slot__teacher">מדריכה מתחלפת</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">10:30</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A</span><span class="schedule-slot__teacher">מדריכה מתחלפת</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">13:30</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">טל</span></div></div>
+</article>
+<article class="schedule-day reveal">
+<div class="schedule-day__head"><h2>שבת</h2></div>
+<div class="schedule-slot"><div class="schedule-slot__time">9:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A</span><span class="schedule-slot__teacher">תאיר</span></div></div>
+<div class="schedule-slot"><div class="schedule-slot__time">10:00</div><div class="schedule-slot__body"><span class="schedule-slot__type">שיעור A+B</span><span class="schedule-slot__teacher">תאיר</span></div></div>
+<p class="schedule-empty">השיעורים נתונים לשינוי.</p>
+</article>
+</div>
+<div aria-label="בחירת יום" class="schedule-day-tabs" data-schedule-tabs=""></div>
+</div>
+</div>
+</section>
+<section class="schedule-booking section">
+<div class="container">
+<div class="contact-grid">
+<div class="schedule-booking__form reveal">
+<h2>קבעו שיעור ראשון</h2>
+<div class="schedule-booking__intro">
+<p>השאירו פרטים ונחזור אליכם לתיאום שיעור ראשון, או פנו אלינו ישירות.</p>
+</div>
+<form data-contact-form="" id="schedule-contact-form" novalidate="">
+<div class="form-row">
+<div class="field"><label for="schedule-name">שם מלא</label><input id="schedule-name" name="name" required="" type="text"/></div>
+<div class="field"><label for="schedule-phone">טלפון</label><input dir="ltr" id="schedule-phone" name="phone" required="" type="tel"/></div>
+</div>
+<div class="field"><label for="schedule-msg">משהו להוסיף או לשאול</label><textarea id="schedule-msg" name="msg" placeholder="מטרה מיוחדת, בירור או כל שאלה נוספת" required=""></textarea></div>
+<div class="contact-submit"><button class="btn btn--primary" type="submit"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M3.2 4.2a1 1 0 0 1 1.1-.1l16 7a1 1 0 0 1 0 1.8l-16 7a1 1 0 0 1-1.4-1.1l1.4-5.4L12 12 4.3 10.6 2.9 5.2a1 1 0 0 1 .3-1Z"></path></svg><span>שליחת פנייה</span></button><div class="form-ok">תודה! פנייתכם נשלחה.</div></div>
+</form>
+</div>
+<div class="contact-info reveal">
+<div class="map"><iframe allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%D7%A8%D7%97%27%20%D7%94%D7%90%D7%A8%22%D7%99%2012%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&amp;output=embed" title="מפת הגעה לפילאטיס האר״י"></iframe></div>
+<div class="info-item"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.5A7.5 7.5 0 0 0 4.5 10c0 5.2 7.5 11.5 7.5 11.5S19.5 15.2 19.5 10A7.5 7.5 0 0 0 12 2.5Zm0 10.1a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2Z"></path></svg><div><p>רח' האר"י 12, ירושלים</p></div></div>
+<div class="info-item"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M6.7 3.2 9 8.5 7.2 10c1.1 2.3 2.9 4.1 5.2 5.2L14 13.4l5.3 2.3a1.5 1.5 0 0 1 .8 1.8l-.8 2.5a1.5 1.5 0 0 1-1.5 1A15.8 15.8 0 0 1 3 6.2a1.5 1.5 0 0 1 1-1.5l2.5-.8a1.5 1.5 0 0 1 1.8.8Z"></path></svg><div><p dir="ltr">053-202-0204</p></div></div>
+<div class="info-item"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm1 10 4.3 2.5-1.1 1.9-5.2-3V7h2v5.5Z"></path></svg><div><p>א׳–ה׳ 07:00–20:00 · ו׳ 08:00–13:00</p></div></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<footer class="site-footer">
+<div class="site-footer__inner">
+<div class="footer-col">
+<div class="footer-brand"><span>פילאטיס האר״י</span></div>
+<p>סטודיו לפילאטיס מכשירים קלאסי בירושלים</p>
+</div>
+<div class="footer-col">
+<h4>ניווט</h4>
+<ul class="footer-nav"><li><a data-route="home" href="#home"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 3.1 3 10.4v9.1A1.5 1.5 0 0 0 4.5 21h4.4v-5.6a1.5 1.5 0 0 1 1.5-1.5h3.2a1.5 1.5 0 0 1 1.5 1.5V21h4.4a1.5 1.5 0 0 0 1.5-1.5v-9.1L12 3.1Z"></path><path d="M12 1.8 1.8 10.1l1.4 1.7L12 4.7l8.8 7.1 1.4-1.7L12 1.8Z"></path></svg><span>דף הבית</span></a></li><li><a data-route="about" href="#about-page"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm0 4.1a1.45 1.45 0 1 1 0 2.9 1.45 1.45 0 0 1 0-2.9Zm2 11h-4v-1.8h1V12h-1v-1.8h3v5.6h1v1.8Z"></path></svg><span>אודות הסטודיו</span></a></li><li><a data-route="schedule" href="#schedule-page"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1.2A2.8 2.8 0 0 1 22 6.8v12.4A2.8 2.8 0 0 1 19.2 22H4.8A2.8 2.8 0 0 1 2 19.2V6.8A2.8 2.8 0 0 1 4.8 4H6V3a1 1 0 0 1 1-1Zm13 7H4v10.2c0 .44.36.8.8.8h14.4c.44 0 .8-.36.8-.8V9Zm-13 3h3v3H7v-3Zm4.5 0h3v3h-3v-3Zm4.5 0h3v3h-3v-3ZM7 16h3v2.5H7V16Zm4.5 0h3v2.5h-3V16Z"></path></svg><span>לוח שיעורים</span></a></li><li><a data-route="pricing" href="#pricing-page"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M5 3.5h14a1.5 1.5 0 0 1 1.5 1.5v16l-3-1.8-3 1.8-3-1.8-3 1.8-3-1.8-3 1.8V5A1.5 1.5 0 0 1 5 3.5Zm2 4v2h10v-2H7Zm0 4v2h6v-2H7Zm8.4 0a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Z"></path></svg><span>מחירים</span></a></li><li><a data-route="home" href="#contact"><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M16.9 2.8a2.6 2.6 0 0 1 3.7 0l.6.6a2.6 2.6 0 0 1 0 3.7L9.2 19.1 3 21l1.9-6.2L16.9 2.8Zm-1.4 4.3 1.4 1.4 2.9-2.9a.6.6 0 0 0 0-.9l-.5-.5a.6.6 0 0 0-.9 0l-2.9 2.9ZM6.6 15.6l-.8 2.6 2.6-.8 7.1-7.1-1.8-1.8-7.1 7.1Z"></path></svg><span>קבעו שיעור ראשון</span></a></li></ul>
+</div>
+<div class="footer-col">
+<h4>צרו קשר</h4>
+<ul class="footer-contact">
+<li><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.5A7.5 7.5 0 0 0 4.5 10c0 5.2 7.5 11.5 7.5 11.5S19.5 15.2 19.5 10A7.5 7.5 0 0 0 12 2.5Zm0 10.1a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2Z"></path></svg><span>רח' האר"י 12, ירושלים</span></li>
+<li><svg aria-hidden="true" class="i" fill="currentColor" viewbox="0 0 24 24"><path d="M6.7 3.2 9 8.5 7.2 10c1.1 2.3 2.9 4.1 5.2 5.2L14 13.4l5.3 2.3a1.5 1.5 0 0 1 .8 1.8l-.8 2.5a1.5 1.5 0 0 1-1.5 1A15.8 15.8 0 0 1 3 6.2a1.5 1.5 0 0 1 1-1.5l2.5-.8a1.5 1.5 0 0 1 1.8.8Z"></path></svg><span dir="ltr">053-202-0204</span></li>
+</ul>
+</div>
+</div>
+<div class="site-footer__bar">
+<span>© פילאטיס האר״י · כל הזכויות שמורות</span>
+</div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
